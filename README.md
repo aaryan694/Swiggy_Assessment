@@ -13,38 +13,6 @@ This project is a comprehensive testing solution for the Zomato Cart Offer featu
 
 ## 🚀 What Was Implemented
 
-### 1. **DTO Classes (Data Transfer Objects)**
-
-#### `cart_request.py`
-- **Purpose**: Handles cart offer application requests
-- **Fields**: `cart_value`, `user_id`, `restaurant_id`
-- **Features**: Input validation, type checking, serialization
-- **Validation**: Ensures positive numeric values for cart_value, positive integers for IDs
-
-#### `cart_response.py`
-- **Purpose**: Represents cart offer application responses
-- **Fields**: `cart_value`
-- **Features**: Response validation, JSON serialization
-
-#### `offer_request.py`
-- **Purpose**: Handles offer management requests
-- **Fields**: `restaurant_id`, `offer_type`, `offer_value`, `customer_segments`
-- **Features**: `OfferType` enum (FLATX, FLAT_PERCENTAGE), segment validation
-- **Validation**: Ensures valid offer types and customer segments (p1, p2, p3)
-
-#### `offer_response.py`
-- **Purpose**: Represents offer management responses
-- **Fields**: `response_msg`
-- **Features**: Response validation and formatting
-
-#### `user_segment_response.py`
-- **Purpose**: Handles user segment responses
-- **Fields**: `segment`
-- **Features**: Segment validation (p1, p2, p3 only)
-
-### 2. **Test Classes**
-
-#### `test_cart_offer.py` - Main Functionality Tests
 **Coverage: 15+ test scenarios**
 
 **Positive Test Cases:**
@@ -119,34 +87,6 @@ This project is a comprehensive testing solution for the Zomato Cart Offer featu
 - **Mock Pattern**: Extensive mocking of external dependencies
 - **Factory Pattern**: Test data creation and management
 - **Strategy Pattern**: Different testing strategies for various scenarios
-
-### **Dependencies**
-```txt
-# Core Testing
-unittest-mock==1.0.1
-
-# HTTP Testing (for API calls)
-requests==2.31.0
-httpx==0.25.0
-
-# Performance Testing
-pytest==7.4.3
-pytest-benchmark==4.0.0
-pytest-xdist==3.5.0
-
-# Security Testing
-bandit==1.7.5
-safety==2.3.5
-
-# Data Validation
-pydantic==2.5.0
-marshmallow==3.20.1
-
-# Development Tools
-black==23.11.0
-flake8==6.1.0
-mypy==1.7.1
-```
 
 ## 🧪 How to Run the Tests
 
@@ -248,33 +188,6 @@ python -m unittest test_cart_offer_security.py -v
 - ✅ Request size limitation
 - ✅ Unauthorized access simulation
 - ✅ Security headers validation
-
-## Dependencies
-
-### Core Dependencies
-- `unittest` - Python testing framework
-- `unittest.mock` - Mocking support
-- `dataclasses` - Data class support
-- `typing` - Type hints
-- `json` - JSON processing
-- `threading` - Concurrency support
-- `concurrent.futures` - Thread pool execution
-
-### Additional Dependencies (requirements.txt)
-- `requests` - HTTP client for API calls
-- `httpx` - Async HTTP client
-- `jsonschema` - JSON schema validation
-- `pytest` - Extended testing framework
-- `pytest-benchmark` - Performance benchmarking
-- `pytest-xdist` - Parallel test execution
-- `bandit` - Security linting
-- `safety` - Dependency security checking
-- `pydantic` - Data validation
-- `marshmallow` - Serialization/deserialization
-- `black` - Code formatting
-- `flake8` - Code linting
-- `mypy` - Type checking
-
 
 ## 🔍 Key Features & Capabilities
 
